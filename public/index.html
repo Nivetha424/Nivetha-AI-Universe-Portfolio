@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080817" />
+  <meta name="description" content="Nivetha — Artificial Intelligence and Data Science student, building practical technology projects." />
+  <title>Nivetha | AI Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="universe" aria-label="Animated 3D galaxy background"></canvas>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">N</span><span>NIVETHA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#journey">Journey</a><a href="#github">GitHub</a><a href="#contact" class="nav-contact">Let's Connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> ARTIFICIAL INTELLIGENCE & DATA SCIENCE</div>
+        <p class="hero-kicker">HELLO, WORLD! I'M</p>
+        <h1>Nivetha<span class="gradient-text">.</span></h1>
+        <h2>Exploring ideas. <span class="gradient-text">Building impact.</span></h2>
+        <p class="hero-description">I’m an AI & Data Science student passionate about turning ideas into practical technology. I enjoy learning, creating and building solutions that can make a difference.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Contact me</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/Nivetha424" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/nivetha-d-b0525b370/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <span class="availability"><i></i> Open to learning opportunities</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"><div class="planet-shine"></div><div class="planet-ring"></div></div>
+        <div class="float-card card-code"><span>⌘</span><div><b>Creative mindset</b><small>Ideas into projects</small></div></div>
+        <div class="float-card card-ai"><span>✧</span><div><b>AI + Data</b><small>Learn · Build · Improve</small></div></div>
+        <div class="hero-caption">MY LITTLE CORNER OF THE UNIVERSE <span>✦</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious mind.<br><span class="gradient-text">Purposeful creator.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-panel glass reveal"><div class="panel-icon">✦</div><h3>A little about me</h3><p>I’m pursuing a B.Tech in Artificial Intelligence and Data Science. I’m interested in using technology to solve real-world problems, especially through AI-powered applications and thoughtful software development.</p><p>I believe in learning by doing: exploring new tools, collaborating with others and improving through every project.</p></div>
+        <div class="about-side reveal"><div class="stat-card"><strong>AI & DS</strong><span>My field of study</span></div><div class="stat-card"><strong>Build</strong><span>My favourite way to learn</span></div><div class="stat-card"><strong>Impact</strong><span>What inspires my ideas</span></div></div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Technologies I’m <span class="gradient-text">exploring.</span></h2><p class="section-intro">A growing toolkit — I’m continuously practising and improving these skills.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card glass reveal"><span class="skill-icon">⌘</span><h3>Programming</h3><p>Java · Python</p><div class="skill-line"><i style="width:76%"></i></div></article>
+        <article class="skill-card glass reveal"><span class="skill-icon">◇</span><h3>Web Development</h3><p>HTML · CSS · JavaScript</p><div class="skill-line"><i style="width:70%"></i></div></article>
+        <article class="skill-card glass reveal"><span class="skill-icon">✳</span><h3>AI & Data Science</h3><p>Machine Learning · Data Analytics</p><div class="skill-line"><i style="width:64%"></i></div></article>
+        <article class="skill-card glass reveal"><span class="skill-icon">▦</span><h3>Tools & Platforms</h3><p>GitHub · VS Code · Streamlit</p><div class="skill-line"><i style="width:68%"></i></div></article>
+      </div>
+      <p class="tiny-note">Skill bars are visual indicators, not formal proficiency ratings. Edit them as your experience grows.</p>
+    </section>
+
+    <section class="section content-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Ideas turned into <span class="gradient-text">projects.</span></h2><p class="section-intro">A selection of concepts and projects I have worked on.</p></div>
+      <div class="project-grid">
+        <article class="project-card glass reveal"><div class="project-top"><span class="project-number">01</span><span class="project-type">AI / ML</span></div><div class="project-art hydro-art"><span>🌧</span><i></i></div><h3>HydroGuard</h3><p>AI-based flood prediction and early-warning concept designed to help identify flood risk and communicate alerts.</p><div class="tags"><span>Python</span><span>Machine Learning</span><span>Streamlit</span></div><span class="project-foot">PROJECT OVERVIEW <b>↗</b></span></article>
+        <article class="project-card glass reveal"><div class="project-top"><span class="project-number">02</span><span class="project-type">ASSISTIVE TECH</span></div><div class="project-art walk-art"><span>🧭</span><i></i></div><h3>WalkMate</h3><p>An assistive navigation project concept focused on helping visually impaired people navigate their surroundings more independently.</p><div class="tags"><span>AI</span><span>Navigation</span><span>Accessibility</span></div><span class="project-foot">PROJECT OVERVIEW <b>↗</b></span></article>
+        <article class="project-card glass reveal"><div class="project-top"><span class="project-number">03</span><span class="project-type">WEB / SOFTWARE</span></div><div class="project-art guardian-art"><span>🛡</span><i></i></div><h3>GuardianLink</h3><p>A project in my GitHub portfolio. Explore the repository for its implementation, features and technical details.</p><div class="tags"><span>GitHub</span><span>Development</span></div><a class="project-foot" href="https://github.com/Nivetha424" target="_blank" rel="noreferrer">VIEW ON GITHUB <b>↗</b></a></article>
+      </div>
+      <p class="tiny-note">HydroGuard and WalkMate are shown as portfolio projects, not GitHub repository links. Add their repository links after publishing them.</p>
+    </section>
+
+    <section class="section content-section journey-section" id="journey">
+      <div class="section-heading reveal"><p class="eyebrow">04 / MY JOURNEY</p><h2>Learning, growing, <span class="gradient-text">moving forward.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">EDUCATION</div><h3>B.Tech – Artificial Intelligence & Data Science</h3><p>Currently pursuing my B.Tech in Artificial Intelligence and Data Science at VSB Engineering College. I am building foundations in programming, data and intelligent systems.</p><small>2nd year · CGPA: 8.83 · Expected graduation: 2029</small></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">INTERNSHIP · THIRANEX</div><h3>Personal Portfolio Website</h3><p>Building a responsive personal portfolio with frontend development, backend APIs and database integration.</p><small>Task 1 · Portfolio website</small></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">CERTIFICATION</div><h3>NPTEL – Programming in Java</h3><p>Completed the NPTEL Programming in Java course.</p><small>Score: 96%</small></article>
+        <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">CERTIFICATION</div><h3>NPTEL – Data Analytics with Python</h3><p>Completed coursework in data analytics using Python.</p><small>Score: 62%</small></article>
+      </div>
+      <div class="achievement-strip reveal"><div><span class="achievement-symbol">🏆</span><div><b>SIH 2025</b><small>Top 50 selection (as shared)</small></div></div><div><span class="achievement-symbol">🚀</span><div><b>India Innovates 2026</b><small>Round 2 – HydroGuard</small></div></div></div>
+    </section>
+
+    <section class="section content-section" id="github">
+      <div class="section-heading reveal"><p class="eyebrow">05 / OPEN SOURCE</p><h2>From my <span class="gradient-text">GitHub universe.</span></h2><p class="section-intro">Public repositories are loaded directly from GitHub.</p></div>
+      <div id="githubStatus" class="github-status">Connecting to GitHub…</div>
+      <div id="repoGrid" class="repo-grid"></div>
+      <a class="button button-ghost github-profile" href="https://github.com/Nivetha424" target="_blank" rel="noreferrer">Explore all repositories ↗</a>
+    </section>
+
+    <section class="section content-section contact-section" id="contact">
+      <div class="contact-copy reveal"><p class="eyebrow">06 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let’s connect.</span></h2><p>I’m always happy to connect, learn and discuss meaningful ideas or opportunities.</p><div class="contact-links"><a href="https://www.linkedin.com/in/nivetha-d-b0525b370/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Nivetha424" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+      <form class="contact-form glass reveal" id="contactForm">
+        <label for="name">Your name</label><input id="name" name="name" required maxlength="80" placeholder="Enter your name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" required maxlength="120" placeholder="you@example.com">
+        <label for="subject">Subject</label><input id="subject" name="subject" maxlength="120" placeholder="What would you like to discuss?">
+        <label for="message">Message</label><textarea id="message" name="message" required maxlength="2000" rows="4" placeholder="Write your message…"></textarea>
+        <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+        <p id="formStatus" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">N</span><span>NIVETHA<span class="brand-dot">.</span></span></a><p>Designed with curiosity and a little cosmic energy.</p><span>© <span id="year"></span> Nivetha</span></footer>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
